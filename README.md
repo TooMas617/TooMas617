@@ -16,6 +16,8 @@ from Time-of-Flight images, to support automated pruning. Comparison of U-Net, S
 and PSPNet trained from scratch, with topology-aware losses (best model: mean IoU 67%,
 clDice 91%). Code and data belong to the company and are not publicly available.
 
+Project page: [M31 Academy, project 25021](https://academy.m31.com/?page_id=53)
+
 ## Projects
 
 | Project | Topic | Stack |
