@@ -3,8 +3,7 @@
 Data scientist with a background in physics, based in Padova, Italy.
 
 - MSc in Data Science, University of Padova (2026) · BSc in Physics, University of Trento
-- Master's thesis at M31: deep learning for semantic segmentation of vineyards from
-  Time-of-Flight images, to support automated pruning
+- Master's thesis at M31 (see below)
 - I enjoy problems where mathematical modelling meets data: understanding the problem,
   formalizing it, and choosing the right method
 - [LinkedIn](https://www.linkedin.com/in/tomas-guarini-9bb94524a/)
